@@ -1,0 +1,20 @@
+{
+  "name": "pyxb_x",
+  "package": "PyXB-X",
+  "version": "1.0.0",
+  "title": "مكتبة pyxb_x — مكتبة pyxb للغة APL للغة APL",
+  "description": "مكتبة pyxb للغة APL. كلمات عربية للغة APL تلف حزمة pyxb.",
+  "entry": "pyxb_x_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyXB-X"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyxb_x"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyxb_x"
+}
